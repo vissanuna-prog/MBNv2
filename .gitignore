@@ -1,0 +1,22 @@
+# Dataset (Ignore uncompressed directory)
+dataset-resized/
+
+# PyTorch/Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Training outputs (Optional to ignore, uncomment if you don't want to upload plots)
+# *.png
+# kfold_summary.txt
