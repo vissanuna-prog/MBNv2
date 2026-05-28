@@ -1,24 +1,3 @@
-# Trash Classification using Customized MobileNetV2 with Stratified K-Fold CV
-
-ระบบจำแนกประเภทขยะโดยใช้โครงข่ายประสาทเทียมแบบคอนโวลูชัน **MobileNetV2 (Customized Classifier Head)** ร่วมกับกระบวนการตรวจสอบความถูกต้องด้วย **Stratified 10-Fold Cross Validation** เพื่อเพิ่มความน่าเชื่อถือและความแม่นยำในการวัดผลโมเดล
-
----
-
-## 🌟 คุณสมบัติเด่นของโปรเจกต์ (Key Features)
-
-* **Customized MobileNetV2 Architecture:** ปรับแต่งเลเยอร์ส่วนหัวการจำแนกประเภท (Classifier Head) เพื่อป้องกันการเรียนรู้จดจำ (Overfitting) และเพิ่มประสิทธิภาพในการดึงคุณลักษณะเด่น (Feature Extraction)
-  * **Dropout (p=0.5)** ช่วยสุ่มตัดการทำงานบางโหนดเพื่อลดความจำเจในการเรียนรู้
-  * **Fully Connected Layer (512 units)** และเปิดใช้งานฟังก์ชัน **ReLU Activation**
-  * **Output Layer (6 classes)** ตามประเภทของขยะ
-* **Stratified 10-Fold Cross Validation (K=10):** นำกระบวนการสลับแบ่งข้อมูลออกเป็น 10 ส่วนเท่าๆ กัน โดยรักษาสัดส่วนของขยะแต่ละคลาสในทุกๆ Fold ให้สม่ำเสมอ เพื่อลดอคติในการทดสอบ (Bias-free Evaluation)
-* **Advanced Data Augmentation:** เสริมสร้างความแกร่งให้โมเดลสามารถทำงานได้จริงในสภาวะแสง แสงสะท้อน และองศาที่หลากหลายด้วยการสุ่มเอียง หมุนภาพ สลับทิศทางแนวนอน และปรับความเข้มของแสงสี (Color Jitter)
-* **Visualization Tools:**
-  * กราฟวิเคราะห์ความถูกต้องและอัตราความสูญเสีย (Accuracy & Loss curves) ในทุกๆ Fold
-  * ตารางวิเคราะห์ความผิดพลาดระดับคลาสด้วย **Confusion Matrix**
-  * รายงานผลสรุปประสิทธิภาพเชิงลึก (Classification Report) เช่น ค่า Precision, Recall และ F1-Score
-
----
-
 ## 📁 โครงสร้างโปรเจกต์ (Project Structure)
 
 ```text
